@@ -1,0 +1,38 @@
+body {
+    background-color: rgb(98, 146, 158);
+}
+h1{
+    color: rgb(253, 253, 255);
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+h2{
+    text-align: center;
+}
+h3{
+    color: rgb(198, 197, 185);
+}
+div{
+    background-color: (84, 106, 123);
+}
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: rgb(84, 106, 123);
+    padding: 10px;
+    gap:20px;
+    text-align: justify;
+}
+.container>div {
+    background-color: #76acb4;
+    text-align: center;
+    padding: 20px auto;
+    font-size: 35px;
+    row-gap: 20px;
+
+}
+img{
+    display: block;
+    margin: auto;
+    width: 50%;
+}

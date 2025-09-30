@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../CLASE_HTML"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Taller 4 html"
+	}
+}
